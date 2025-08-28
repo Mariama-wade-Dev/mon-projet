@@ -1,0 +1,162 @@
+
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Mitr', sans-serif;
+  background: #f7f9fb;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.try-free {
+  color: #2563eb;
+  padding: 10px 20px;
+  border: 2px solid #2563eb;
+  border-radius: 20px;
+  background: none;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 50px;
+  gap: 30px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.titre-paragraphe {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.conteneur {
+  display: flex;
+  gap: 10px;
+}
+
+.mail {
+  padding: 10px 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  min-width: 220px;
+}
+
+.selectionner {
+  background: #2563eb;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-image img {
+  max-width: 100%;
+}
+
+/* Services */
+.services {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.services__title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: left;
+  background: white;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.06);
+}
+
+.card__icon {
+  width: 64px;
+  margin-bottom: 18px;
+}
+
+.card--blue {
+  background: linear-gradient(180deg, #3677ff 0%, #2563eb 100%);
+  color: white;
+}
+.card--blue .card__text { color: #e6efff; }
+
+.card--light { background: #eef2f7; }
+.card--peach { background: #fbd9aa; }
+
+.services__type{
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.email {
+  padding: 10px 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  min-width: 220px;
+  display:  inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+  margin-top: 20px;
+}
+
+.selectionneur {
+  background: #2563eb;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  display:  inline-block;
+  vertical-align: middle;
+ 
+}
+
+/* Footer */
+.footer  {
+  text-align: center;
+  padding: 40px;
+ 
+}
